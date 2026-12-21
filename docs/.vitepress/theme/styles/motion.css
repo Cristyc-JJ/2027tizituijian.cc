@@ -1,0 +1,91 @@
+/* ==========================================================================
+   ICE CRYSTAL V1.0 · motion.css
+   轻盈、克制、流畅的冰晶与悬浮动效，严格支持 prefers-reduced-motion
+   ========================================================================== */
+
+@keyframes icFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes icMenuIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes icFloatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes icFloatAlt {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6px, 8px, 0) scale(1.03);
+  }
+}
+
+.ic-enter {
+  animation: icFadeUp var(--ic-dur-slow) var(--ic-ease) both;
+}
+
+.ic-enter-delay-1 {
+  animation-delay: 80ms;
+}
+
+.ic-enter-delay-2 {
+  animation-delay: 160ms;
+}
+
+.ic-enter-delay-3 {
+  animation-delay: 240ms;
+}
+
+/* Scroll reveal hooks (gracefully visible even before JS or with reduced motion) */
+.ic-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 640ms var(--ic-ease), transform 640ms var(--ic-ease);
+}
+
+.ic-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .ic-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

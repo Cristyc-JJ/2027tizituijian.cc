@@ -1,0 +1,331 @@
+{
+  "source": "https://jctj.cc",
+  "verifiedAt": "2026-12-21",
+  "total": 46,
+  "ok": 46,
+  "failed": 0,
+  "assets": [
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/chatgpt.svg",
+      "localPath": "/images/ai/chatgpt.svg",
+      "bytes": 1687,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/claude.svg",
+      "localPath": "/images/ai/claude.svg",
+      "bytes": 1696,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/gemini.svg",
+      "localPath": "/images/ai/gemini.svg",
+      "bytes": 2836,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/deepseek.svg",
+      "localPath": "/images/ai/deepseek.svg",
+      "bytes": 2164,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/grok.svg",
+      "localPath": "/images/ai/grok.svg",
+      "bytes": 756,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/qwen.svg",
+      "localPath": "/images/ai/qwen.svg",
+      "bytes": 1016,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/kimi.svg",
+      "localPath": "/images/ai/kimi.svg",
+      "bytes": 781,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/perplexity.svg",
+      "localPath": "/images/ai/perplexity.svg",
+      "bytes": 603,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/poe.svg",
+      "localPath": "/images/ai/poe.svg",
+      "bytes": 2144,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/manus.svg",
+      "localPath": "/images/ai/manus.svg",
+      "bytes": 3224,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/genspark.svg",
+      "localPath": "/images/ai/genspark.svg",
+      "bytes": 561,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/claude-code.svg",
+      "localPath": "/images/ai/claude-code.svg",
+      "bytes": 368,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/openai-codex.svg",
+      "localPath": "/images/ai/openai-codex.svg",
+      "bytes": 1687,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/gemini-cli.svg",
+      "localPath": "/images/ai/gemini-cli.svg",
+      "bytes": 920,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/cursor.svg",
+      "localPath": "/images/ai/cursor.svg",
+      "bytes": 547,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/windsurf.svg",
+      "localPath": "/images/ai/windsurf.svg",
+      "bytes": 820,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/github-copilot.svg",
+      "localPath": "/images/ai/github-copilot.svg",
+      "bytes": 2019,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/antigravity.svg",
+      "localPath": "/images/ai/antigravity.svg",
+      "bytes": 920,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/cline.svg",
+      "localPath": "/images/ai/cline.svg",
+      "bytes": 750,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/roo-code.svg",
+      "localPath": "/images/ai/roo-code.svg",
+      "bytes": 763,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/opencode.svg",
+      "localPath": "/images/ai/opencode.svg",
+      "bytes": 235,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/aider.svg",
+      "localPath": "/images/ai/aider.svg",
+      "bytes": 561,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/midjourney.svg",
+      "localPath": "/images/ai/midjourney.svg",
+      "bytes": 4012,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/dalle.svg",
+      "localPath": "/images/ai/dalle.svg",
+      "bytes": 398,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/sora.svg",
+      "localPath": "/images/ai/sora.svg",
+      "bytes": 4567,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/ideogram.svg",
+      "localPath": "/images/ai/ideogram.svg",
+      "bytes": 2503,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/krea.svg",
+      "localPath": "/images/ai/krea.svg",
+      "bytes": 1355,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/runway.svg",
+      "localPath": "/images/ai/runway.svg",
+      "bytes": 752,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/kling.svg",
+      "localPath": "/images/ai/kling.svg",
+      "bytes": 2245,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/pika.svg",
+      "localPath": "/images/ai/pika.svg",
+      "bytes": 497,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/novelai.svg",
+      "localPath": "/images/ai/novelai.svg",
+      "bytes": 930,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/suno.svg",
+      "localPath": "/images/ai/suno.svg",
+      "bytes": 308,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/elevenlabs.svg",
+      "localPath": "/images/ai/elevenlabs.svg",
+      "bytes": 236,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/notion-ai.svg",
+      "localPath": "/images/ai/notion-ai.svg",
+      "bytes": 1139,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/photoroom.svg",
+      "localPath": "/images/ai/photoroom.svg",
+      "bytes": 561,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/ai/magnific-ai.svg",
+      "localPath": "/images/ai/magnific-ai.svg",
+      "bytes": 561,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/verge.png",
+      "localPath": "/images/clients/verge.png",
+      "bytes": 12655,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/shadowrocket.jpg",
+      "localPath": "/images/clients/shadowrocket.jpg",
+      "bytes": 1688,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/v2rayn.png",
+      "localPath": "/images/clients/v2rayn.png",
+      "bytes": 7623,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/v2rayng.png",
+      "localPath": "/images/clients/v2rayng.png",
+      "bytes": 2327,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/meta.png",
+      "localPath": "/images/clients/meta.png",
+      "bytes": 4487,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/flclash.webp",
+      "localPath": "/images/clients/flclash.webp",
+      "bytes": 12068,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/karing.jpg",
+      "localPath": "/images/clients/karing.jpg",
+      "bytes": 1792,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/hiddify.jpg",
+      "localPath": "/images/clients/hiddify.jpg",
+      "bytes": 1608,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/sfa.png",
+      "localPath": "/images/clients/sfa.png",
+      "bytes": 28091,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "ok": true,
+      "url": "https://jctj.cc/images/clients/clashmi.jpg",
+      "localPath": "/images/clients/clashmi.jpg",
+      "bytes": 2184,
+      "verifiedAt": "2026-12-21"
+    }
+  ]
+}

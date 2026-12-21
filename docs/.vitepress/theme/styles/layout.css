@@ -1,0 +1,348 @@
+/* ==========================================================================
+   ICE CRYSTAL V1.0 · layout.css
+   顶级 Crystal 导航、宽敞三栏文章阅读布局、自适应容器
+   ========================================================================== */
+
+/* Crystal Glass Top Navigation */
+.VPNavBar {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  box-shadow:
+    0 10px 34px rgba(24, 36, 60, 0.045),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.85) !important;
+}
+
+.VPNavBar .content-body {
+  background: transparent !important;
+}
+
+.VPNavBarTitle .title {
+  color: var(--ic-ink) !important;
+  font-weight: 800 !important;
+  font-size: 16px !important;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* Clean pill navigation links (never tall 70px bars) */
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .button {
+  height: 36px !important;
+  line-height: 36px !important;
+  margin: auto 1px !important;
+  padding: 0 11px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: var(--ic-ink-soft) !important;
+  border-radius: var(--ic-r-pill) !important;
+  white-space: nowrap !important;
+  transition: background-color var(--ic-dur-fast) var(--ic-ease), color var(--ic-dur-fast) var(--ic-ease);
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuGroup .button:hover {
+  color: var(--ic-ink) !important;
+  background: rgba(221, 235, 255, 0.55) !important;
+}
+
+.VPNavBarMenuLink.active {
+  color: var(--ic-aurora-deep) !important;
+  background: rgba(221, 235, 255, 0.65) !important;
+  font-weight: 600 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Floating Crystal Dropdown Menu */
+.VPMenu {
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(26px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(160%) !important;
+  border-radius: 22px !important;
+  padding: 10px !important;
+  box-shadow: var(--ic-sh-crystal) !important;
+  animation: icMenuIn 220ms var(--ic-ease);
+}
+
+.VPMenuLink .link {
+  border-radius: 14px !important;
+  padding: 8px 14px !important;
+  font-size: 13.5px !important;
+  color: var(--ic-ink-soft) !important;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.VPMenuLink .link:hover {
+  background: var(--ic-bg-glacier) !important;
+  color: var(--ic-aurora-deep) !important;
+}
+
+/* Home Page Full-Bleed Canvas */
+.VPHome {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.VPContent.is-home {
+  padding-top: var(--vp-nav-height) !important;
+}
+
+/* Three-Column Article Reading Layout (Balanced, zero left/right clipping at 1280px+) */
+:root {
+  --vp-sidebar-width: 224px;
+}
+
+.VPSidebar {
+  background: rgba(247, 249, 253, 0.82) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding-top: calc(var(--vp-nav-height) + 18px) !important;
+  padding-left: 16px !important;
+  padding-right: 12px !important;
+  width: var(--vp-sidebar-width) !important;
+}
+
+.VPSidebarItem.level-0 > .item > .text {
+  color: var(--ic-ink) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+}
+
+.VPSidebarItem .link {
+  border-radius: 12px;
+  padding: 5px 10px;
+  color: var(--ic-ink-soft);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.VPSidebarItem.is-active > .item > .link {
+  background: rgba(221, 235, 255, 0.65);
+  color: var(--ic-aurora-deep);
+  font-weight: 600;
+}
+
+@media (min-width: 960px) {
+  .VPContent.has-sidebar {
+    padding-left: var(--vp-sidebar-width) !important;
+  }
+  .VPDoc:not(.has-sidebar) .content {
+    max-width: 1060px;
+  }
+  .VPDoc.has-sidebar {
+    padding: 24px 16px 80px !important;
+  }
+  .VPDoc.has-sidebar .container {
+    max-width: 100% !important;
+    gap: 16px !important;
+    justify-content: space-between !important;
+  }
+  .VPDoc.has-sidebar .content {
+    padding: 0 10px 80px !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+  .VPDoc.has-sidebar .content-container {
+    max-width: 780px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+  }
+  .VPDoc .aside {
+    padding-left: 8px !important;
+    flex: 0 0 236px !important;
+    max-width: 236px !important;
+    width: 236px !important;
+  }
+  .VPDoc .aside-container {
+    width: 228px !important;
+    position: sticky;
+    top: calc(var(--vp-nav-height) + 18px);
+    height: auto !important;
+    max-height: calc(100vh - var(--vp-nav-height) - 28px);
+    overflow-y: auto;
+    padding-top: 0 !important;
+  }
+}
+
+.VPDoc .container {
+  gap: 16px;
+}
+
+/* Sticky Right Outline Card */
+.VPDocAsideOutline {
+  position: sticky;
+  top: calc(var(--vp-nav-height) + 24px);
+}
+
+.VPDocAsideOutline .content {
+  padding: 16px 18px;
+  border-radius: var(--ic-r-md);
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: var(--ic-sh-pearl-sm);
+}
+
+.VPDocAsideOutline .outline-title {
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  color: var(--ic-ink) !important;
+  margin-bottom: 8px;
+}
+
+.VPDocAsideOutline .outline-marker {
+  width: 3px !important;
+  border-radius: 99px;
+  background: var(--ic-aurora) !important;
+}
+
+.VPDocAsideOutline .outline-link {
+  font-size: 12.5px !important;
+  line-height: 1.55 !important;
+  color: var(--ic-muted) !important;
+}
+
+.VPDocAsideOutline .outline-link.active {
+  color: var(--ic-aurora-deep) !important;
+  font-weight: 600 !important;
+}
+
+/* Soft Editorial Typography for Long-Form Chinese Articles */
+.vp-doc {
+  font-size: 15.5px;
+  line-height: 1.9;
+  color: var(--ic-ink-soft);
+}
+
+.vp-doc h1 {
+  font-size: clamp(1.9rem, 3.4vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.03em;
+  color: var(--ic-ink);
+  margin: 0 0 20px;
+}
+
+.vp-doc h2 {
+  font-size: clamp(1.32rem, 2.2vw, 1.62rem);
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--ic-ink);
+  margin: 44px 0 18px;
+  padding: 12px 18px;
+  border-radius: var(--ic-r-sm);
+  background: linear-gradient(90deg, rgba(221, 235, 255, 0.48), rgba(247, 249, 253, 0));
+}
+
+.vp-doc h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--ic-ink);
+  margin: 28px 0 12px;
+}
+
+.vp-doc strong {
+  color: var(--ic-ink);
+}
+
+.vp-doc a {
+  color: var(--ic-aurora-deep);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.vp-doc a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.vp-doc blockquote {
+  margin: 24px 0;
+  padding: 18px 24px;
+  border-radius: var(--ic-r-md);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: var(--ic-sh-crystal);
+  color: var(--ic-ink);
+}
+
+.vp-doc blockquote p {
+  margin: 6px 0;
+  color: var(--ic-ink);
+}
+
+/* Pearl Floating Tables */
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+  margin: 22px 0;
+  padding: 6px;
+}
+
+.vp-doc thead th {
+  background: var(--ic-bg-glacier);
+  color: var(--ic-ink);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 12px 14px;
+  white-space: nowrap;
+  text-align: left;
+}
+
+.vp-doc thead th:first-child {
+  border-radius: 14px 0 0 14px;
+}
+
+.vp-doc thead th:last-child {
+  border-radius: 0 14px 14px 0;
+}
+
+.vp-doc tbody tr {
+  background: var(--ic-pearl);
+  box-shadow: var(--ic-sh-pearl-sm);
+}
+
+.vp-doc tbody td {
+  padding: 13px 14px;
+  font-size: 14px;
+  color: var(--ic-ink-soft);
+}
+
+.vp-doc tbody td:first-child {
+  border-radius: 14px 0 0 14px;
+  color: var(--ic-ink);
+  font-weight: 600;
+}
+
+.vp-doc tbody td:last-child {
+  border-radius: 0 14px 14px 0;
+}
+
+/* Prev / Next Floating Pearl Cards */
+.VPDocFooter .pager-link {
+  border-radius: var(--ic-r-md) !important;
+  background: var(--ic-pearl) !important;
+  box-shadow: var(--ic-sh-pearl-sm) !important;
+  padding: 16px 20px !important;
+  transition: transform var(--ic-dur-fast) var(--ic-ease), box-shadow var(--ic-dur-fast) var(--ic-ease);
+}
+
+.VPDocFooter .pager-link:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ic-sh-pearl-md) !important;
+}
+
+/* Footer */
+.VPFooter {
+  background: linear-gradient(180deg, var(--ic-bg-soft) 0%, var(--ic-bg-glacier) 100%) !important;
+}
+
+/* Page inner container utility */
+.ic-shell {
+  width: 100%;
+  max-width: var(--ic-container);
+  margin: 0 auto;
+  padding: 0 24px;
+}

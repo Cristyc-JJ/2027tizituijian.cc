@@ -1,0 +1,103 @@
+{
+  "total": 12,
+  "ok": 12,
+  "verifiedAt": "2026-12-21",
+  "assets": [
+    {
+      "slug": "edgenova",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/bianyuanjiedian.webp",
+      "localPath": "/images/brands/edgenova.webp",
+      "bytes": 3186,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "jilianyun",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/jilianyun.webp",
+      "localPath": "/images/brands/jilianyun.webp",
+      "bytes": 2420,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "guangnianti",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/guangnianti.webp",
+      "localPath": "/images/brands/guangnianti.webp",
+      "bytes": 4136,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "speedworld",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/sujie.webp",
+      "localPath": "/images/brands/speedworld.webp",
+      "bytes": 1706,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "kuaili",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/kuaili.webp",
+      "localPath": "/images/brands/kuaili.webp",
+      "bytes": 7112,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "kexinyun",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/kexinyun.webp",
+      "localPath": "/images/brands/kexinyun.webp",
+      "bytes": 4264,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "yunjiexian",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/yunjiexian.webp",
+      "localPath": "/images/brands/yunjiexian.webp",
+      "bytes": 8702,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "dalaoyun",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/dalaoyun.webp",
+      "localPath": "/images/brands/dalaoyun.webp",
+      "bytes": 7980,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "huanqiuti",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/huanqiuti.webp",
+      "localPath": "/images/brands/huanqiuti.webp",
+      "bytes": 5228,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "shandianshu",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/shandianshu.webp",
+      "localPath": "/images/brands/shandianshu.webp",
+      "bytes": 5382,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "liulianyun",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/liulianyun.webp",
+      "localPath": "/images/brands/liulianyun.webp",
+      "bytes": 8320,
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "slug": "shenxing",
+      "ok": true,
+      "source": "https://fanqiangjichang.cc/images/brands/shenxingjiasu.webp",
+      "localPath": "/images/brands/shenxing.webp",
+      "bytes": 8340,
+      "verifiedAt": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+/* ==========================================================================
+   ICE CRYSTAL V1.0 · responsive.css
+   严格覆盖 320 / 360 / 375 / 390 / 430 / 768 / 1024 / 1280 / 1440 / 1920
+   ========================================================================== */
+
+@media (max-width: 1380px) {
+  .VPNavBarMenuLink,
+  .VPNavBarMenuGroup .button {
+    padding: 0 7px !important;
+    font-size: 12.5px !important;
+  }
+}
+
+@media (max-width: 959px) {
+  .VPDocAside {
+    display: none !important;
+  }
+  .ic-shell {
+    padding: 0 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vp-doc {
+    font-size: 15px;
+    line-height: 1.82;
+  }
+  .VPDoc {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  /* Lighter blur on mobile for silky performance */
+  .surface-crystal,
+  .surface-aurora {
+    backdrop-filter: blur(12px) saturate(135%);
+    -webkit-backdrop-filter: blur(12px) saturate(135%);
+  }
+}
+
+@media (max-width: 480px) {
+  .ic-shell {
+    padding: 0 14px;
+  }
+  .surface-crystal,
+  .surface-aurora {
+    border-radius: var(--ic-r-md);
+  }
+}
+
+@media (max-width: 360px) {
+  .VPNavBarTitle .title {
+    font-size: 14.5px !important;
+  }
+}

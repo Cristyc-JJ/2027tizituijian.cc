@@ -1,0 +1,19 @@
+{
+  "name": "2027tizituijian-cc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2027梯子推荐 (2027tizituijian.cc) - 2026年度梯子测评总结与2027梯子推荐、排行榜及选购指南",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs && pagefind --site docs/.vitepress/dist --glob \"**/*.html\" && node scripts/postbuild.mjs",
+    "docs:preview": "vitepress preview docs",
+    "typecheck": "tsc --noEmit",
+    "audit:seo": "node scripts/audit-site.mjs"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "typescript": "^5.7.0",
+    "vitepress": "^1.6.3"
+  }
+}

@@ -1,0 +1,85 @@
+/* ==========================================================================
+   ICE CRYSTAL V1.0 · global.css
+   严格零线条原则：清除所有默认分割线、边框、网格线与下划线干扰
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ic-bg);
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  font-family: var(--ic-font-sans);
+  color: var(--ic-ink);
+  background:
+    radial-gradient(ellipse 64% 48% at 14% 0%, rgba(221, 235, 255, 0.42), transparent 68%),
+    radial-gradient(ellipse 56% 42% at 88% 4%, rgba(232, 236, 250, 0.56), transparent 66%),
+    var(--ic-bg-soft);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Strip EVERY decorative border, rule & divider across VitePress chrome */
+.VPNav,
+.VPNavBar,
+.VPNavBar.has-sidebar,
+.VPNavBar .content-body,
+.VPNavBar .divider,
+.VPNavBar .divider-line,
+.VPLocalNav,
+.VPSidebar,
+.VPSidebarItem,
+.VPFooter,
+.VPDocFooter,
+.VPDocFooter .prev-next,
+.VPDocAsideOutline .content,
+.vp-doc h2,
+.vp-doc hr,
+.vp-doc table,
+.vp-doc tr,
+.vp-doc th,
+.vp-doc td,
+.vp-doc blockquote,
+.vp-doc .custom-block,
+.VPMenu,
+.VPSwitch {
+  border: none !important;
+  outline: none;
+}
+
+.divider,
+.divider-line {
+  background-color: transparent !important;
+  display: none !important;
+}
+
+.vp-doc hr {
+  display: none;
+}
+
+/* Soft focus visibility for keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  box-shadow: 0 0 0 3px rgba(120, 155, 234, 0.38) !important;
+  border-radius: 12px;
+}
+
+/* Selection */
+::selection {
+  background: rgba(120, 155, 234, 0.24);
+  color: var(--ic-ink);
+}
