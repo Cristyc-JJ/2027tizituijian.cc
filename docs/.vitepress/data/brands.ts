@@ -18,6 +18,7 @@ export interface BrandRecord {
   isFeatured: boolean
   disclosure?: string
   registerUrl: string
+  registerUrls?: string[]
   promoCode: string
   protocols: string
   lineInfo: string
@@ -46,7 +47,12 @@ export const brands: BrandRecord[] = [
     tier: 'S',
     isFeatured: true,
     disclosure: '商业推广主推品牌（本站唯一重点主推，含推广链接）',
-    registerUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrl: 'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    ],
     promoCode: 'xk808（参考 8 折，以结算页实时生效为准）',
     protocols: 'V2Ray / Trojan / Shadowsocks',
     lineInfo: '全线 IPLC 专线 · 200+ 全球节点 · 全系 1x 流量倍率',

@@ -2,8 +2,23 @@
 import { onMounted, onUnmounted, watch } from 'vue'
 import { useRoute } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
+import { featuredBrand } from '../data/brands'
 import FloatingTOC from './components/FloatingTOC.vue'
 import EdgeNovaAside from './components/EdgeNovaAside.vue'
+
+const edgeNovaPool = featuredBrand.registerUrls?.length
+  ? featuredBrand.registerUrls
+  : [featuredBrand.registerUrl]
+
+function randomizeEdgeNovaLink(event: Event) {
+  const target = event.target as HTMLElement | null
+  const anchor = target?.closest?.('a[href]') as HTMLAnchorElement | null
+  if (!anchor) return
+  if (edgeNovaPool.includes(anchor.href)) {
+    const nextUrl = edgeNovaPool[Math.floor(Math.random() * edgeNovaPool.length)]
+    anchor.href = nextUrl
+  }
+}
 
 const { Layout } = DefaultTheme
 const route = useRoute()
@@ -45,10 +60,16 @@ function setupReveal() {
 
 onMounted(() => {
   setTimeout(setupReveal, 60)
+  document.addEventListener('click', randomizeEdgeNovaLink, true)
+  document.addEventListener('auxclick', randomizeEdgeNovaLink, true)
+  document.addEventListener('contextmenu', randomizeEdgeNovaLink, true)
 })
 
 onUnmounted(() => {
   observer?.disconnect()
+  document.removeEventListener('click', randomizeEdgeNovaLink, true)
+  document.removeEventListener('auxclick', randomizeEdgeNovaLink, true)
+  document.removeEventListener('contextmenu', randomizeEdgeNovaLink, true)
 })
 
 watch(
